@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muscle Specification Module</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+  <section class="muscle-module" aria-label="Interactive muscle module">
+    <div class="muscle-figure">
+      <svg version="1.2" viewBox="0 0 210 297" xmlns="http://www.w3.org/2000/svg" aria-label="Interactive muscle graphic">
+        <image href="svg/body.svg" x="0" y="0" width="210" height="297" class="body-silhouette"></image>
+        <path d="m 56.268777,103.36574 c 0,0 17.263163,-9.758364 18.82904,-33.340004 0,0 -9.274277,4.47525 -18.82904,33.340004 z" id="bicepsRight" class="muscle-part" data-label="Right biceps"></path>
+        <path d="m 124.0761,158.89701 c 0,0 -11.74638,17.61044 -1.04646,38.06502 0,0 6.70824,-8.82337 1.04646,-38.06502 z" id="thighLeft" class="muscle-part" data-label="Left thigh"></path>
+        <path d="m 67.813481,104.72171 c 0,0 -1.539051,-15.928124 13.326156,-27.876634 0,0 1.33359,8.20199 -13.326156,27.876634 z" id="tricepsRight" class="muscle-part" data-label="Right triceps"></path>
+        <path d="m 88.139007,63.086293 c -0.285114,0.427671 4.925169,4.45903 13.127533,-3.36194 0,0 -9.365373,0.480294 -13.127533,3.36194 z" id="shoulderRight" class="muscle-part" data-label="Right shoulder"></path>
+        <path d="m 156.50554,102.93655 c 0,0 -17.26318,-9.758363 -18.82906,-33.340006 0,0 9.2743,4.475243 18.82906,33.340006 z" id="bicepsLeft" class="muscle-part" data-label="Left biceps"></path>
+        <path d="m 145.05197,104.28441 c 0,0 1.53905,-15.928129 -13.32619,-27.876639 0,0 -1.33359,8.202 13.32619,27.876639 z" id="tricepsLeft" class="muscle-part" data-label="Left triceps"></path>
+        <path d="m 88.373864,158.93568 c 0,0 11.746396,17.61044 1.04646,38.06502 0,0 -6.70823,-8.82337 -1.04646,-38.06502 z" id="thighRight" class="muscle-part" data-label="Right thigh"></path>
+        <path d="m 125.14823,63.093281 c 0.28511,0.427671 -4.92517,4.45903 -13.12754,-3.36194 0,0 9.36538,0.480294 13.12754,3.36194 z" id="shoulderLeft" class="muscle-part" data-label="Left shoulder"></path>
+      </svg>
+    </div>
+
+    <aside class="module-right">
+      <div class="module-topline">
+        <h1>Settings</h1>
+        <button id="resetButton" type="button" class="ghost-button">Reset</button>
+      </div>
+      <div id="valueRows" class="value-rows"></div>
+      <div class="module-total">
+        <span>Total intensity</span>
+        <strong id="totalValue">0</strong>
+      </div>
+      <p class="hint">Click a muscle to cycle intensity levels from 0 to 9.</p>
+    </aside>
+  </section>
+
+  <script src="functionality.js"></script>
+</body>
+</html>
